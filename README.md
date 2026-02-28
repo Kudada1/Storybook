@@ -1,46 +1,148 @@
-# Getting Started with Create React App
+## How to Build the Component Library from Start to Finish
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-## Available Scripts
+### Step 1: Install Node.js and npm
+ You can download it from [Node.js](https://nodejs.org/).
+- Verify the installation:
+  ```bash
+  node -v
+  npm -v
+  ```
 
-In the project directory, you can run:
+### Step 2: Set Up the Project
+1. **Clone the Repository**:
+   ```bash
+   git clone <repository-url>
+   cd component-library
+   ```
 
-### `npm start`
+2. **Install Dependencies**:
+   ```bash
+   npm install
+   ```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+### Step 3: Install Required Packages
+- Install the following packages if they are not already included in the `package.json`:
+  - React and React DOM:
+    ```bash
+    npm install react react-dom
+    ```
+  - TypeScript:
+    ```bash
+    npm install typescript @types/react @types/react-dom
+    ```
+  - Storybook:
+    ```bash
+    npx storybook@latest init
+    ```
+  - Styled Components:
+    ```bash
+    npm install styled-components @types/styled-components
+    ```
+  - Testing Library:
+    ```bash
+    npm install @testing-library/react @testing-library/jest-dom
+    ```
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+### Step 4: Run Storybook
+1. **Start Storybook**:
+   ```bash
+   npm run storybook
+   ```
+2. **Access Storybook**:
+   Open your browser and navigate to [http://localhost:6006](http://localhost:6006).
 
-### `npm test`
+### Step 5: Run the Application Locally
+1. **Start the Development Server**:
+   ```bash
+   npm start
+   ```
+2. **Access the Application**:
+   Open your browser and navigate to [http://localhost:3000](http://localhost:3000).
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Step 6: Build the Application
+1. **Create a Production Build**:
+   ```bash
+   npm run build
+   ```
+2. The build files will be available in the `build/` directory.
 
-### `npm run build`
+### Step 7: Run the Application with Docker
+1. **Install Docker**:
+   - Download and install Docker from [Docker](https://www.docker.com/).
+   - Verify the installation:
+     ```bash
+     docker --version
+     ```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+2. **Build the Docker Image**:
+   ```bash
+   docker build -t makurumidze_kudakwashe_coding_assignment12 .
+   ```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+3. **Run the Docker Container**:
+   ```bash
+   docker run -p 8083:80 makurumidze_kudakwashe_coding_assignment12
+   ```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+4. **Access the Application**:
+   Open your browser and navigate to [http://127.0.0.1:8083](http://127.0.0.1:8083).
 
-### `npm run eject`
+### Step 8: Initialize Git Repository and Push to GitHub
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+1. **Initialize Git Repository**:
+   ```bash
+   git init
+   ```
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+2. **Add README File**:
+   ```bash
+   git add README.md
+   ```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+3. **Commit Changes**:
+   ```bash
+   git commit -m "first commit"
+   ```
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+4. **Set Main Branch**:
+   ```bash
+   git branch -M main
+   ```
 
-## Learn More
+5. **Add Remote Repository**:
+   ```bash
+   git remote add origin https://github.com/Kudada1/Storybook.git
+   ```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+6. **Push to GitHub**:
+   ```bash
+   git push -u origin main
+   ```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Project Structure
+
+- `src/components`: Contains all the reusable components.
+- `Dockerfile`: Used to create a Docker image for the production build.
+- `README.md`: Instructions for setting up and running the project.
+- `public/`: Contains static assets and the base HTML file.
+- `src/`: Contains the main application code.
+
+## Components
+
+The library includes the following components:
+- Button
+- Label
+- Text
+- Table
+- Table Header
+- Table Row
+- Table Cell
+- Table Footer
+- Dropdown
+- Radio Button
+- Img
+- Hero Image
+- Card
+
+Each component is fully documented and tested to ensure reliability and ease of use.
